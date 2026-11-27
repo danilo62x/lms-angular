@@ -7,8 +7,6 @@
 
 A learning management system front end built with Angular 19 (standalone components) and Tailwind CSS v4. It covers what a course platform needs on the student side: a public site with a course catalog, course detail pages and search, plus an auth-guarded student area with a progress dashboard, lesson player, quizzes, certificates and profile. All content is mock data in TypeScript files, so the project runs without a backend.
 
-Live preview: https://template.dev.br/preview/lms-angular/
-
 ## Pages included
 
 17 routed pages, all lazy loaded with `loadComponent`.
@@ -108,11 +106,14 @@ Interface strings load at runtime through Transloco from `public/assets/i18n/` (
 
 ## Other stacks
 
-This LMS is part of a template catalog where each vertical exists in several stacks (HTML, React, Vue 3, Angular, Laravel). The other LMS versions and the other verticals are listed at https://template.dev.br.
+This template also exists in 4 other stacks, with the same screens and visual identity. All of them are free:
 
-## Support this project
+- React 19: https://github.com/danilo62x/lms-react
+- Vue 3: https://github.com/danilo62x/lms-vue3
+- Laravel 11: https://github.com/danilo62x/lms-laravel
+- Static HTML: https://github.com/danilo62x/lms-html
 
-This template is free to use. If it saved you some time, you can support the project with a donation at https://template.dev.br/doar?template=lms-angular.
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 
